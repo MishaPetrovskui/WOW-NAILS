@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Відгуки — WOW NAILS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">WOW <span>NAILS</span></a>
+  <button class="burger" aria-label="Меню"></button>
+  <nav>
+    <a href="index.html">Головна</a>
+    <a href="courses.html">Курси</a>
+    <a href="index.html#gallery">Роботи</a>
+    <a href="reviews.html" class="active">Відгуки</a>
+    <a href="index.html#footer">Контакти</a>
+  </nav>
+</header>
+
+<section>
+  <div class="section-head">
+    <div class="stamp">27 відгуків</div>
+    <h2>Що кажуть після курсів</h2>
+    <p>Реальні коментарі студенток — без редагування, тільки скорочення довгих</p>
+  </div>
+
+  <div class="filters">
+    <div class="filter-group">
+      <label for="rf-course">Курс</label>
+      <select id="rf-course">
+        <option value="all">Усі курси</option>
+        <option value="manicure">Комбінований манікюр</option>
+        <option value="pedicure">Педикюр із розбором помилок</option>
+        <option value="french">Класика та французький</option>
+      </select>
+    </div>
+    <div class="filter-count" id="rf-count">Показано 9 відгуків</div>
+  </div>
+
+  <div class="grid" id="review-grid">
+
+    <div class="review-card" data-course="manicure">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-1.jpg" alt="Аня" onerror="imgFallback(this,'img/gallery-1.jpg')"></div>
+        <div><div class="review-name">Аня, 2 потік</div><div class="review-course">Комбінований манікюр</div></div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="review-quote">Боялась навіть подумати про фрезер — здавалось, поріжу собі все, що можна. Після третього модуля вже робила манікюр подрузі, і руки цілі залишились в обох.</p>
+    </div>
+
+    <div class="review-card" data-course="pedicure">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-2.jpg" alt="Марина" onerror="imgFallback(this,'img/gallery-2.jpg')"></div>
+        <div><div class="review-name">Марина</div><div class="review-course">Педикюр із розбором помилок</div></div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="review-quote">Думала, що вже все знаю — робила педикюр рідним рік. Куратор на першому ж фото показав, що я неправильно тримаю фрезу. Сама б ніколи не помітила.</p>
+    </div>
+
+    <div class="review-card" data-course="french">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-3.jpg" alt="Оля" onerror="imgFallback(this,'img/gallery-3.jpg')"></div>
+        <div><div class="review-name">Оля</div><div class="review-course">Класика та французький</div></div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="review-quote">Френч завжди виходив кривим, хоч скільки трафаретів купувала. Показали, що справа в куті пензля — за тиждень практики лінія вирівнялась сама.</p>
+    </div>
+
+    <div class="review-card" data-course="manicure">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-4.jpg" alt="Катя" onerror="imgFallback(this,'img/gallery-4.jpg')"></div>
+        <div><div class="review-name">Катя, 1 потік</div><div class="review-course">Комбінований манікюр</div></div>
+      </div>
+      <div class="stars">★★★★☆</div>
+      <p class="review-quote">Матеріал добре структурований, дивилась перед кожним новим клієнтом. Модуль про типові помилки — окремо цінний, бо там саме мої косяки й розібрані.</p>
+    </div>
+
+    <div class="review-card" data-course="pedicure">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-1.jpg" alt="Ліда" onerror="imgFallback(this,'img/gallery-1.jpg')"></div>
+        <div><div class="review-name">Ліда</div><div class="review-course">Педикюр із розбором помилок</div></div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="review-quote">Формат "надіслала фото — отримала розбір" виявився набагато кориснішим, ніж просто дивитись відео. Друге домашнє завдання вже було помітно чистіше.</p>
+    </div>
+
+    <div class="review-card" data-course="french">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-2.jpg" alt="Настя" onerror="imgFallback(this,'img/gallery-2.jpg')"></div>
+        <div><div class="review-name">Настя</div><div class="review-course">Класика та французький</div></div>
+      </div>
+      <div class="stars">★★★★☆</div>
+      <p class="review-quote">Модуль про підбір кольору під тон шкіри — те, чого не було в жодному безкоштовному відео на ютубі. Реально закрив прогалину.</p>
+    </div>
+
+    <div class="review-card" data-course="manicure">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-3.jpg" alt="Оксана" onerror="imgFallback(this,'img/gallery-3.jpg')"></div>
+        <div><div class="review-name">Оксана</div><div class="review-course">Комбінований манікюр</div></div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="review-quote">Записалась в останній день знижки, думала — встигну подивитись коли-небудь. В результаті пройшла за вихідні, бо реально затягує.</p>
+    </div>
+
+    <div class="review-card" data-course="pedicure">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-4.jpg" alt="Іра" onerror="imgFallback(this,'img/gallery-4.jpg')"></div>
+        <div><div class="review-name">Іра</div><div class="review-course">Педикюр із розбором помилок</div></div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="review-quote">Робота з проблемними зонами — модуль, який шукала окремо і не знаходила ніде. Тут розібрали натоптиші і вросле нормально, без "просто акуратно").</p>
+    </div>
+
+    <div class="review-card" data-course="french">
+      <div class="review-top">
+        <div class="review-photo"><img src="img/gallery-1.jpg" alt="Юля" onerror="imgFallback(this,'img/gallery-1.jpg')"></div>
+        <div><div class="review-name">Юля</div><div class="review-course">Класика та французький</div></div>
+      </div>
+      <div class="stars">★★★★★</div>
+      <p class="review-quote">Модуль про фото робіт для портфоліо — думала, що це "вода", а виявилось найпрактичнішим. Тепер фотографії реально показувати клієнтам.</p>
+    </div>
+
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-track">
+    <span>3 дні знижки</span><span>Диплом після завершення</span><span>Розбір робіт особисто</span><span>Доступ назавжди</span>
+    <span>3 дні знижки</span><span>Диплом після завершення</span><span>Розбір робіт особисто</span><span>Доступ назавжди</span>
+  </div>
+</div>
+
+<section>
+  <div class="section-head" style="text-align:center">
+    <h2>Готова стати наступною?</h2>
+    <p>Три курси зі знижкою — поки розпродаж ще триває</p>
+  </div>
+  <div style="display:flex; justify-content:center">
+    <a class="btn btn-solid" href="courses.html">Переглянути курси →</a>
+  </div>
+</section>
+
+<footer id="footer">
+  <div>© 2026 WOW NAILS</div>
+  <div>
+    <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const sel = document.getElementById('rf-course');
+  const cards = Array.from(document.querySelectorAll('#review-grid .review-card'));
+  const countEl = document.getElementById('rf-count');
+
+  function wordFor(n){
+    if (n % 10 === 1 && n % 100 !== 11) return 'відгук';
+    if ([2,3,4].includes(n % 10) && ![12,13,14].includes(n % 100)) return 'відгуки';
+    return 'відгуків';
+  }
+
+  function apply(){
+    const val = sel.value;
+    let shown = 0;
+    cards.forEach(c => {
+      const match = val === 'all' || c.dataset.course === val;
+      c.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    countEl.textContent = `Показано ${shown} ${wordFor(shown)}`;
+  }
+  sel.addEventListener('change', apply);
+  apply();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог курсів — WOW NAILS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">WOW <span>NAILS</span></a>
+  <button class="burger" aria-label="Меню"></button>
+  <nav>
+    <a href="index.html">Головна</a>
+    <a href="courses.html" class="active">Курси</a>
+    <a href="index.html#gallery">Роботи</a>
+    <a href="index.html#footer">Контакти</a>
+    <a href="reviews.html">Відгуки</a>
+  </nav>
+</header>
+
+<section>
+  <div class="section-head">
+    <div class="stamp">Каталог</div>
+    <h2>Усі курси зі знижкою</h2>
+    <p>Обирай напрямок — знижка діє, поки триває розпродаж</p>
+  </div>
+
+  <div class="filters">
+    <div class="filter-group">
+      <label for="f-category">Напрямок</label>
+      <select id="f-category">
+        <option value="all">Усі</option>
+        <option value="manicure">Манікюр</option>
+        <option value="pedicure">Педикюр</option>
+        <option value="coating">Покриття</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label for="f-level">Рівень</label>
+      <select id="f-level">
+        <option value="all">Будь-який</option>
+        <option value="start">Новачкам</option>
+        <option value="feedback">Із фідбеком</option>
+        <option value="practice">Для практики</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label for="f-sort">Сортування</label>
+      <select id="f-sort">
+        <option value="discount">Спочатку більша знижка</option>
+        <option value="price-asc">Спочатку дешевші</option>
+        <option value="price-desc">Спочатку дорожчі</option>
+      </select>
+    </div>
+    <div class="filter-count" id="f-count">Знайдено 3 курси</div>
+  </div>
+
+  <div class="grid" id="course-grid">
+
+    <a class="card-link" href="course-manicure.html" data-course-item data-category="manicure" data-level="start" data-price="400" data-discount="73">
+    <div class="card">
+      <span class="tag">−73%</span>
+      <div class="card-photo">
+        <img src="img/course-1.jpg" alt="Комбінований манікюр" onerror="imgFallback(this,'img/course-1.jpg')">
+      </div>
+      <div class="card-body">
+        <h3>Комбінований манікюр</h3>
+        <div class="meta"><span class="chip">Новачкам</span><span class="chip">5 модулів</span></div>
+        <p>Швидка і акуратна техніка без запилів та порізів. З нуля — базові рухи фрезером і апаратом.</p>
+        <div class="price-row"><span class="price-new">400 ₴</span><span class="price-old">1 500 ₴</span></div>
+      </div>
+      <span class="btn btn-solid btn-block">Дивитись програму</span>
+    </div>
+    </a>
+
+    <a class="card-link" href="course-pedicure.html" data-course-item data-category="pedicure" data-level="feedback" data-price="450" data-discount="85">
+    <div class="card">
+      <span class="tag">−85%</span>
+      <div class="card-photo">
+        <img src="img/course-2.jpg" alt="Педикюр із розбором помилок" onerror="imgFallback(this,'img/course-2.jpg')">
+      </div>
+      <div class="card-body">
+        <h3>Педикюр із розбором помилок</h3>
+        <div class="meta"><span class="chip">Із фідбеком</span><span class="chip">6 модулів</span></div>
+        <p>Надсилаєш свою роботу — куратор розбирає та підказує, що виправити. Живий фідбек, не запис.</p>
+        <div class="price-row"><span class="price-new">450 ₴</span><span class="price-old">3 000 ₴</span></div>
+      </div>
+      <span class="btn btn-solid btn-block">Дивитись програму</span>
+    </div>
+    </a>
+
+    <a class="card-link" href="course-french.html" data-course-item data-category="coating" data-level="practice" data-price="350" data-discount="71">
+    <div class="card">
+      <span class="tag">−71%</span>
+      <div class="card-photo">
+        <img src="img/course-3.jpg" alt="Класика та френч" onerror="imgFallback(this,'img/course-3.jpg')">
+      </div>
+      <div class="card-body">
+        <h3>Класика та французький</h3>
+        <div class="meta"><span class="chip">Для практики</span><span class="chip">5 модулів</span></div>
+        <p>Чисті лінії, рівна посадка гель-лаку й акуратний френч без трафаретів — тільки рука і практика.</p>
+        <div class="price-row"><span class="price-new">350 ₴</span><span class="price-old">1 200 ₴</span></div>
+      </div>
+      <span class="btn btn-solid btn-block">Дивитись програму</span>
+    </div>
+    </a>
+
+  </div>
+
+  <p class="empty-state" id="empty-state">За такими фільтрами курсів поки нема. Спробуй інший напрямок або рівень.</p>
+</section>
+
+<div class="strip">
+  <div class="strip-track">
+    <span>3 дні знижки</span><span>Диплом після завершення</span><span>Розбір робіт особисто</span><span>Доступ назавжди</span>
+    <span>3 дні знижки</span><span>Диплом після завершення</span><span>Розбір робіт особисто</span><span>Доступ назавжди</span>
+  </div>
+</div>
+
+<footer id="footer">
+  <div>© 2026 WOW NAILS</div>
+  <div>
+    <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="catalog.js"></script>
+</body>
+</html>
